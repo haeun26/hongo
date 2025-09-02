@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/hongo/static/css/main.d9601cb6.css",
+    "main.js": "/hongo/static/js/main.577fd7cf.js",
+    "static/media/home-page-fashion-deal-day-bg.jpg": "/hongo/static/media/home-page-fashion-deal-day-bg.4774f07eae9feeb3041d.jpg",
+    "static/media/infa-02.jpg": "/hongo/static/media/infa-02.ce3c05b9db26427ec62e.jpg",
+    "index.html": "/hongo/index.html",
+    "static/media/icon_check_off.svg": "/hongo/static/media/icon_check_off.123d49c45255401f31f6.svg",
+    "static/media/icon_check_on.svg": "/hongo/static/media/icon_check_on.1269cbc67aca7cce360a.svg",
+    "main.d9601cb6.css.map": "/hongo/static/css/main.d9601cb6.css.map",
+    "main.577fd7cf.js.map": "/hongo/static/js/main.577fd7cf.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d9601cb6.css",
+    "static/js/main.577fd7cf.js"
+  ]
+}

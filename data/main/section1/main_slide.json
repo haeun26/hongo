@@ -1,0 +1,49 @@
+{
+    "슬라이드": [
+        {
+            "id":"main-slide-1",
+            "클래스이름":"slide last", 
+            "이미지":"./images/slide3.jpg",
+            "타이틀1":"2025 NEW COLLECTION",
+            "타이틀2":"Autumn breeze",
+            "타이틀3":"Fashion should be a form of escapism, and not a form of imprisonment",
+            "타이틀4":"SHOP COLLECTION"
+        },
+        {
+            "id":"main-slide-2",
+            "클래스이름":"slide slide1", 
+            "이미지":"./images/slide1.jpg",
+            "타이틀1":"2025 NEW COLLECTION",
+            "타이틀2":"For Summer",
+            "타이틀3":"Fashion should be a form of escapism, and not a form of imprisonment",
+            "타이틀4":"SHOP COLLECTION"
+        },
+        {
+            "id":"main-slide-3",
+            "클래스이름":"slide slide2", 
+            "이미지":"./images/slide2.jpg",
+            "타이틀1":"2025 NEW COLLECTION",
+            "타이틀2":"Winter Magic",
+            "타이틀3":"Fashion should be a form of escapism, and not a form of imprisonment",
+            "타이틀4":"SHOP COLLECTION"
+        },
+        {
+            "id":"main-slide-4",
+            "클래스이름":"slide slide3", 
+            "이미지":"./images/slide3.jpg",
+            "타이틀1":"2025 NEW COLLECTION",
+            "타이틀2":"Autumn breeze",
+            "타이틀3":"Fashion should be a form of escapism, and not a form of imprisonment",
+            "타이틀4":"SHOP COLLECTION"
+        },
+        {
+            "id":"main-slide-5",
+            "클래스이름":"slide first", 
+            "이미지":"./images/slide1.jpg",
+            "타이틀1":"2025 NEW COLLECTION",
+            "타이틀2":"For Summer",
+            "타이틀3":"Fashion should be a form of escapism, and not a form of imprisonment",
+            "타이틀4":"SHOP COLLECTION"
+        }
+    ]
+}
